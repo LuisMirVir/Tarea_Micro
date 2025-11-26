@@ -48,7 +48,7 @@ services:
     expose:
       - 8003
     networks:
-      microservices:
+      - microservices
     volumes:
       - ./volume/simulador:/data
       - ./pagos:/go/src/pagos
@@ -78,7 +78,7 @@ services:
     ports:
       - 6379:6379
   cliente:
-    image: registry.gitlab.com/tareas-arquitectura-de-software-curso/microservicios/cliente:latest
+    build: ./cliente
     networks:
       microservices:
     ports:
@@ -87,3 +87,4 @@ services:
       - 80
 networks:
   microservices:
+
