@@ -32,15 +32,13 @@ Este repositorio contiene los siguientes directorios y archivos:
 
 Descarga el código del repositorio utilizando el siguiente comando:
 
-`git clone https://gitlab.com/tareas-arquitectura-de-software-curso/microservicios/docker-microservicios.git`
+`git clone https://github.com/LuisMirVir/Tarea_Micro.git`
 
 Ingresa a la carpeta del proyecto:
 
-`cd docker-microservicios`
+`cd Tarea_Micro`
 
-Descarga el código fuente de los microservicios y componentes del sistema:
-
-`git submodule update --init --recursive`
+Descarga el código fuente de los microservicios 
 
 ## Configuración
 
