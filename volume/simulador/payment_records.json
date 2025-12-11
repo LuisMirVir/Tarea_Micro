@@ -1,255 +1,279 @@
 {
     "712-51-5689": [
         {
-            "amount": 6645,
-            "transaction_type": "aplicacion",
-            "status": "IN-PROGRESS",
+            "amount": 2925,
+            "transaction_type": "pagina-web",
+            "status": "COMPLETED",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "658a5c76fadf4a6f98808a9659e50b53",
-            "source": "conekta"
+            "transaction_id": "f5dc5d0e5028472582192f09a0cbd63e",
+            "source": "paypal"
+        },
+        {
+            "amount": 6652,
+            "transaction_type": "aplicacion",
+            "status": "COMPLETED",
+            "creation_date": "11/12/2025 00:00:00",
+            "transaction_id": "faa41493bb034b83bd39986418a73d98",
+            "source": "openpay"
+        },
+        {
+            "amount": 3145,
+            "transaction_type": "transferencia",
+            "status": "COMPLETED",
+            "creation_date": "11/12/2025 00:00:00",
+            "transaction_id": "a8ce30cfcea6477996e1a053c33ee83d",
+            "source": "openpay"
         }
     ],
     "188-63-7647": [
         {
-            "amount": 4858,
+            "amount": 7201,
             "transaction_type": "transferencia",
             "status": "PENDING",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "bd0ce3794f684dbf9a644913c1c44f77",
-            "source": "paypal"
+            "transaction_id": "deab99e2d3f84a1cbc3b1da4cd69c82b",
+            "source": "conekta"
         },
         {
-            "amount": 6138,
+            "amount": 5204,
             "transaction_type": "transferencia",
             "status": "IN-PROGRESS",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "cc33f754560b45a6b13e7aed45a9f7c0",
+            "transaction_id": "8e69ef4b86e8488cbe3909013ec4806c",
             "source": "mercado-pago"
         },
         {
-            "amount": 4970,
-            "transaction_type": "pagina-web",
-            "status": "IN-PROGRESS",
-            "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "8ffce1ff69bb4a2cbefd6ff7920475e0",
-            "source": "conekta"
-        },
-        {
-            "amount": 4548,
-            "transaction_type": "pagina-web",
+            "amount": 7988,
+            "transaction_type": "transferencia",
             "status": "PENDING",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "17c1b6957c634981b25cd56f23f5aed7",
-            "source": "conekta"
+            "transaction_id": "e0c69eb1a5fb4cd1a5bfb536231206be",
+            "source": "openpay"
         },
         {
-            "amount": 3565,
-            "transaction_type": "pagina-web",
+            "amount": 2703,
+            "transaction_type": "transferencia",
             "status": "DECLINED",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "88cde0603f6d4d549ee4f93039f7eb07",
-            "source": "mercado-pago"
-        },
-        {
-            "amount": 7830,
-            "transaction_type": "transferencia",
-            "status": "COMPLETED",
-            "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "dd1ada58a45b4bccac3eaf67ba943ea6",
+            "transaction_id": "442750767a7b4aa68876b2b8bddcaebd",
             "source": "paypal"
         },
         {
-            "amount": 4129,
-            "transaction_type": "pagina-web",
+            "amount": 5373,
+            "transaction_type": "aplicacion",
+            "status": "PENDING",
+            "creation_date": "11/12/2025 00:00:00",
+            "transaction_id": "90c6983b92904e5e8fdeb24a371f0ea8",
+            "source": "openpay"
+        },
+        {
+            "amount": 5766,
+            "transaction_type": "transferencia",
+            "status": "DECLINED",
+            "creation_date": "11/12/2025 00:00:00",
+            "transaction_id": "b3372e1abac94835a5b59cd3c9eb58ee",
+            "source": "conekta"
+        },
+        {
+            "amount": 7270,
+            "transaction_type": "transferencia",
             "status": "IN-PROGRESS",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "f33236110f414e04bc50e504e779e08c",
-            "source": "mercado-pago"
+            "transaction_id": "d27f5afab77e45bb84fac76a12ebea89",
+            "source": "conekta"
+        },
+        {
+            "amount": 5555,
+            "transaction_type": "pagina-web",
+            "status": "COMPLETED",
+            "creation_date": "11/12/2025 00:00:00",
+            "transaction_id": "0337351afd0546119980c982e77019fd",
+            "source": "openpay"
+        },
+        {
+            "amount": 7225,
+            "transaction_type": "aplicacion",
+            "status": "DECLINED",
+            "creation_date": "11/12/2025 00:00:00",
+            "transaction_id": "a8fbddefb345445193555c99da725f30",
+            "source": "openpay"
+        },
+        {
+            "amount": 5067,
+            "transaction_type": "transferencia",
+            "status": "IN-PROGRESS",
+            "creation_date": "11/12/2025 00:00:00",
+            "transaction_id": "edef94a489b34967a561e207de33a35d",
+            "source": "conekta"
         }
     ],
     "127-25-6138": [
         {
-            "amount": 4947,
-            "transaction_type": "aplicacion",
-            "status": "PENDING",
-            "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "dbebb51dde18443bb47f58738fcdcdb7",
-            "source": "mercado-pago"
-        },
-        {
-            "amount": 5404,
+            "amount": 4599,
             "transaction_type": "transferencia",
             "status": "IN-PROGRESS",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "4c9af9baae83484ba8bad1d9509dbb0e",
+            "transaction_id": "ee6837c097774d4c848f2b42842a2288",
+            "source": "conekta"
+        },
+        {
+            "amount": 5194,
+            "transaction_type": "aplicacion",
+            "status": "IN-PROGRESS",
+            "creation_date": "11/12/2025 00:00:00",
+            "transaction_id": "12ff1c6b72f04140b10aa804b46e7b28",
             "source": "openpay"
         },
         {
-            "amount": 3587,
+            "amount": 6404,
             "transaction_type": "transferencia",
-            "status": "DECLINED",
+            "status": "PENDING",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "005ba1ddf1034b0b96bda4f0183c5611",
-            "source": "mercado-pago"
+            "transaction_id": "d1a8448939f04a8bbca5de8939428821",
+            "source": "openpay"
         },
         {
-            "amount": 6553,
+            "amount": 7133,
             "transaction_type": "aplicacion",
-            "status": "COMPLETED",
+            "status": "PENDING",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "cb7ce019cecb4b7dace8642f4dd7c97e",
-            "source": "conekta"
+            "transaction_id": "30121e9af65140c2b0d39a80f012b50f",
+            "source": "openpay"
         }
     ],
     "117-33-5058": [
         {
-            "amount": 6612,
-            "transaction_type": "transferencia",
-            "status": "PENDING",
+            "amount": 7306,
+            "transaction_type": "aplicacion",
+            "status": "DECLINED",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "6f14bfc24b5b4d30bd810b9b85ff4c84",
+            "transaction_id": "8a8f85bf8ed74d90bbbc5f0f4c4a2e09",
+            "source": "paypal"
+        },
+        {
+            "amount": 7365,
+            "transaction_type": "pagina-web",
+            "status": "IN-PROGRESS",
+            "creation_date": "11/12/2025 00:00:00",
+            "transaction_id": "79d1b9c971a1402b9c0367a0f825b5e1",
             "source": "openpay"
         },
         {
-            "amount": 7324,
+            "amount": 5050,
             "transaction_type": "aplicacion",
-            "status": "COMPLETED",
+            "status": "PENDING",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "421d35e661d647d98d104ee6266155e6",
-            "source": "conekta"
-        },
-        {
-            "amount": 4771,
-            "transaction_type": "pagina-web",
-            "status": "COMPLETED",
-            "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "0407d74035474c8ebfc3fbab0672d6cb",
+            "transaction_id": "2ff6acc5390b493f8dd63b0eb5c95233",
             "source": "mercado-pago"
         },
         {
-            "amount": 3416,
-            "transaction_type": "pagina-web",
-            "status": "COMPLETED",
-            "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "5173bde245e443699b0dc598fcbc4bfc",
-            "source": "openpay"
-        },
-        {
-            "amount": 7862,
-            "transaction_type": "pagina-web",
-            "status": "COMPLETED",
-            "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "59da4069004e49cc9c1b96e2807271c0",
-            "source": "openpay"
-        },
-        {
-            "amount": 4175,
+            "amount": 4022,
             "transaction_type": "aplicacion",
             "status": "IN-PROGRESS",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "2983df53ac3c49df8ce4a7c6b2fab2c8",
-            "source": "conekta"
-        },
-        {
-            "amount": 7324,
-            "transaction_type": "aplicacion",
-            "status": "COMPLETED",
-            "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "1eee904e230b4bd2a3cd4dac6cde3678",
-            "source": "mercado-pago"
-        },
-        {
-            "amount": 3857,
-            "transaction_type": "transferencia",
-            "status": "PENDING",
-            "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "e3c7a2baa1d94e2ab6171e1d4a5075ff",
+            "transaction_id": "0ced800b938b48efbc031a9c215829e5",
             "source": "mercado-pago"
         }
     ],
     "803-25-5926": [
         {
-            "amount": 2587,
-            "transaction_type": "pagina-web",
-            "status": "PENDING",
+            "amount": 6796,
+            "transaction_type": "aplicacion",
+            "status": "COMPLETED",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "59b764c04c6e412eb67c81a4e3931f07",
+            "transaction_id": "6fe53e3bf5034ea4acca7362290c8c98",
             "source": "openpay"
         },
         {
-            "amount": 7373,
+            "amount": 5635,
             "transaction_type": "aplicacion",
             "status": "PENDING",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "52a3267a53f94d3680ab00f813bc035d",
-            "source": "paypal"
+            "transaction_id": "977d23a7ecf44d00bd49d9d522ea920e",
+            "source": "openpay"
         },
         {
-            "amount": 5648,
+            "amount": 5554,
             "transaction_type": "pagina-web",
-            "status": "COMPLETED",
+            "status": "DECLINED",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "27c837a42479476ab15b2e2656d5dafc",
-            "source": "conekta"
+            "transaction_id": "14ad385a7fcc415fa1abf8dc21829648",
+            "source": "openpay"
         },
         {
-            "amount": 5254,
-            "transaction_type": "pagina-web",
-            "status": "COMPLETED",
-            "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "e3db2d5f04ac406ba97b9c41944e417d",
-            "source": "paypal"
-        },
-        {
-            "amount": 7524,
+            "amount": 4860,
             "transaction_type": "aplicacion",
-            "status": "COMPLETED",
+            "status": "IN-PROGRESS",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "aebbb4f68e354c86bed8a474e9bfa760",
+            "transaction_id": "e8a3c66fce804b47a5de460166502782",
+            "source": "paypal"
+        },
+        {
+            "amount": 7240,
+            "transaction_type": "aplicacion",
+            "status": "DECLINED",
+            "creation_date": "11/12/2025 00:00:00",
+            "transaction_id": "cee1e85b672b4859b322a8c54abfd727",
             "source": "conekta"
         },
         {
-            "amount": 6027,
-            "transaction_type": "pagina-web",
-            "status": "COMPLETED",
-            "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "c8e12c833c0d48d697e1f01580e3a95b",
-            "source": "paypal"
-        },
-        {
-            "amount": 6821,
-            "transaction_type": "pagina-web",
-            "status": "COMPLETED",
-            "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "fefb369c9652483d9d8921eb091ba871",
-            "source": "paypal"
-        }
-    ],
-    "804-08-1401": [
-        {
-            "amount": 6531,
-            "transaction_type": "pagina-web",
-            "status": "COMPLETED",
-            "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "00c29dd690f44b3ba3347e9ee5d1eedc",
-            "source": "paypal"
-        },
-        {
-            "amount": 3916,
+            "amount": 3724,
             "transaction_type": "transferencia",
-            "status": "IN-PROGRESS",
+            "status": "DECLINED",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "1d6f46e436724e7b9534c6fff1c091b9",
-            "source": "mercado-pago"
+            "transaction_id": "69aa44bff2264f34991daf592dd29e6f",
+            "source": "paypal"
         },
         {
-            "amount": 3766,
+            "amount": 5855,
             "transaction_type": "transferencia",
-            "status": "IN-PROGRESS",
+            "status": "PENDING",
             "creation_date": "11/12/2025 00:00:00",
-            "transaction_id": "6f79dafe5a9d4542aa6fcc178d31ce5a",
+            "transaction_id": "5f449f996f1345c5a4dc45c64e6306db",
             "source": "mercado-pago"
         }
     ],
-    "826-68-9835": []
+    "804-08-1401": [],
+    "826-68-9835": [
+        {
+            "amount": 7390,
+            "transaction_type": "pagina-web",
+            "status": "COMPLETED",
+            "creation_date": "11/12/2025 00:00:00",
+            "transaction_id": "ae52e8d77ca94f3a800663ca0d8eab89",
+            "source": "conekta"
+        },
+        {
+            "amount": 6178,
+            "transaction_type": "aplicacion",
+            "status": "IN-PROGRESS",
+            "creation_date": "11/12/2025 00:00:00",
+            "transaction_id": "242ca93a0a5c4dfcbcdd87a8f051de77",
+            "source": "openpay"
+        },
+        {
+            "amount": 5634,
+            "transaction_type": "pagina-web",
+            "status": "COMPLETED",
+            "creation_date": "11/12/2025 00:00:00",
+            "transaction_id": "3f4e8711e2e848f58a4f5cebe957fcc4",
+            "source": "mercado-pago"
+        },
+        {
+            "amount": 4761,
+            "transaction_type": "aplicacion",
+            "status": "PENDING",
+            "creation_date": "11/12/2025 00:00:00",
+            "transaction_id": "d78fba19a4454cf3b5c733a80668b15c",
+            "source": "conekta"
+        },
+        {
+            "amount": 4813,
+            "transaction_type": "aplicacion",
+            "status": "DECLINED",
+            "creation_date": "11/12/2025 00:00:00",
+            "transaction_id": "faca167128ea4196a382de536e57feef",
+            "source": "openpay"
+        }
+    ]
 }
