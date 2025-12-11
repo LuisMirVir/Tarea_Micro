@@ -41,14 +41,13 @@ class GetPayments extends HomeEvent {
   const GetPayments(this.client);
 }
 
-// SOLO NOTIFICACIÓN DE TEXTO (REQUERIMIENTO b)
 class NotifyTelegram extends HomeEvent {
   final Cliente cliente;
 
   const NotifyTelegram(this.cliente);
 }
 
-// NOTIFICACIÓN + DOCUMENTO PDF (REQUERIMIENTO c)
+
 class NotifyTelegramWithDocument extends HomeEvent {
   final Cliente cliente;
 

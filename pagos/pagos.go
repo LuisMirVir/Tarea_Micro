@@ -3,12 +3,16 @@ package main
 import (
 	"encoding/json"
 	"fmt"
-	"html"
 	"log"
 	"net/http"
 	"os"
 
 	"github.com/gorilla/mux"
+)
+
+const (
+	filePath   = "/data/payment_records.json"
+	serverPort = "8003"
 )
 
 type PaymentRecord struct {
@@ -22,45 +26,52 @@ type PaymentRecord struct {
 
 type PaymentRecords map[string][]PaymentRecord
 
-func main() {
-	router := setupRouter()
-	fmt.Println("Servidor de Pagos corriendo en el puerto 8003...")
-	log.Fatal(http.ListenAndServe(":8003", router))
+func readPaymentRecordsFromFile(path string) (PaymentRecords, error) {
+	if _, err := os.Stat(path); os.IsNotExist(err) {
+		return nil, fmt.Errorf("archivo no encontrado: %w", err)
+	}
+
+	data, err := os.ReadFile(path)
+	if err != nil {
+		return nil, fmt.Errorf("error al leer archivo: %w", err)
+	}
+
+	var records PaymentRecords
+	if err := json.Unmarshal(data, &records); err != nil {
+		return nil, fmt.Errorf("error al parsear JSON: %w", err)
+	}
+
+	return records, nil
+}
+
+func GetPayments(w http.ResponseWriter, r *http.Request) {
+	records, err := readPaymentRecordsFromFile(filePath)
+	if err != nil {
+		log.Printf("Error obteniendo pagos: %v", err)
+		if os.IsNotExist(err) {
+			http.Error(w, "No se encontró el archivo payment_records.json", http.StatusNotFound)
+		} else {
+			http.Error(w, "Error interno al leer o procesar el archivo de pagos", http.StatusInternalServerError)
+		}
+		return
+	}
+
+	w.Header().Set("Content-Type", "application/json; charset=UTF-8")
+	if err := json.NewEncoder(w).Encode(records); err != nil {
+		log.Printf("Error codificando respuesta JSON: %v", err)
+		http.Error(w, "Error interno al procesar la respuesta.", http.StatusInternalServerError)
+		return
+	}
 }
 
 func setupRouter() *mux.Router {
 	router := mux.NewRouter()
-	router.HandleFunc("/", Index)
 	router.HandleFunc("/records", GetPayments).Methods("GET")
 	return router
 }
 
-func Index(w http.ResponseWriter, r *http.Request) {
-	fmt.Fprintf(w, "Hello, %q", html.EscapeString(r.URL.Path))
-}
-
-func GetPayments(w http.ResponseWriter, r *http.Request) {
-	w.Header().Set("Content-Type", "application/json; charset=UTF-8")
-
-	filePath := "/data/payment_records.json"
-
-	if _, err := os.Stat(filePath); os.IsNotExist(err) {
-		http.Error(w, "No se encontró el archivo payment_records.json", http.StatusNotFound)
-		return
-	}
-
-	data, err := os.ReadFile(filePath)
-	if err != nil {
-		http.Error(w, "Error al leer el archivo de pagos", http.StatusInternalServerError)
-		return
-	}
-
-	var paymentRecords PaymentRecords
-	if err := json.Unmarshal(data, &paymentRecords); err != nil {
-		http.Error(w, "Error al parsear el archivo JSON de pagos", http.StatusInternalServerError)
-		return
-	}
-
-	w.WriteHeader(http.StatusOK)
-	json.NewEncoder(w).Encode(paymentRecords)
+func main() {
+	router := setupRouter()
+	log.Printf("Servidor de Pagos corriendo en el puerto %s...", serverPort)
+	log.Fatal(http.ListenAndServe(":"+serverPort, router))
 }
