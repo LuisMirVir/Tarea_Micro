@@ -275,11 +275,9 @@ class _DetailsPopUpState extends State<DetailsPopUp> {
               const SizedBox(
                 height: 20.0,
               ),
-              // BOTONES SEPARADOS PARA NOTIFICACIONES
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 children: [
-                  // BOTÓN 1: SOLO NOTIFICACIÓN (REQUERIMIENTO b)
                   ActionButton(
                     callback: () {
                       BlocProvider.of<HomeBloc>(context).add(
@@ -289,7 +287,6 @@ class _DetailsPopUpState extends State<DetailsPopUp> {
                     text: "notificar cliente",
                   ),
                   
-                  // BOTÓN 2: NOTIFICACIÓN + PÓLIZA (REQUERIMIENTO c)
                   ActionButton(
                     callback: () {
                       BlocProvider.of<HomeBloc>(context).add(
